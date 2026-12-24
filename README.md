@@ -45,5 +45,5 @@
 
 ## Contact
 
-Portfolio: https://ryu9634.github.io
-Email: ryusp0515@naver.com
+- Portfolio: https://ryu9634.github.io
+- Email: ryusp0515@naver.com
